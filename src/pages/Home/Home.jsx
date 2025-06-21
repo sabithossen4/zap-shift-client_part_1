@@ -1,0 +1,20 @@
+import React from 'react';
+import Banner from './Banner';
+import Services from './Services';
+import ClientLogosMarquee from './ClientLogosMarquee';
+import Benefits from './Benefits';
+import BeMerchant from './BeMerchant';
+
+const Home = () => {
+  return (
+    <div>
+      <Banner></Banner>
+      <Services></Services>
+      <ClientLogosMarquee></ClientLogosMarquee>
+      <Benefits></Benefits>
+      <BeMerchant></BeMerchant>
+    </div>
+  );
+};
+
+export default Home;
